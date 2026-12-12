@@ -18,7 +18,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.samokir.pdtutor"
+      "package": "com.samokirsteam.pdtutor"
     },
     "web": {
       "output": "server",
